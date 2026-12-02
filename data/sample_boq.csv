@@ -1,0 +1,5 @@
+item,unit,planned_qty,actual_qty,planned_rate,actual_rate
+Concrete M25,m3,100,75,6500,6800
+Reinforcement steel,kg,5000,5200,72,74
+Brickwork,m2,300,280,950,950
+Plastering,m2,600,610,220,230

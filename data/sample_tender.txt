@@ -1,0 +1,7 @@
+SAMPLE PROJECT TENDER - DEMONSTRATION DATA
+Project: Commercial Building, Pune
+Scope: RCC frame, masonry, plastering and finishing.
+Contractor shall submit daily progress reports.
+All BOQ quantities and rates are subject to engineer verification.
+Safety equipment must be used by all site personnel.
+This sample is fictional and for software demonstration only.
